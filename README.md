@@ -200,6 +200,12 @@ O limite de colaboradores é definido pelo **porte empresarial** informado no ca
 - No mínimo 8 páginas/telas navegáveis (login, cadastro, painel, funil, clientes, serviços, relatórios e configurações/equipe);
 - Interface consistente com o Manual de Identidade Visual.
 
+## 🎬 Demonstração em vídeo
+
+Vídeo de apresentação do BlueBox (38 s), mostrando o painel de gestão e os principais recursos do produto:
+
+[▶ Assista ao vídeo](docs/evidencias/video-apresentacao-bluebox.mp4)
+
 ## 🗺️ Cronograma / marcos
 
 | Marco | Entrega |
